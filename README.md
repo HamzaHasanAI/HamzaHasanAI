@@ -14,6 +14,12 @@ Computer Science student at German Jordanian University, focused on artificial i
 
 <img src="project.svg" alt="Master Agent Network" width="100%"/>
 
+## Featured Projects
+
+### [Lahja Python — Arabic Customer Message Classifier](https://github.com/HamzaHasanAI/lahja-python)
+
+A Python and Streamlit project that classifies Arabic customer messages into six support categories. It uses TF-IDF with character n-grams and logistic regression. Group-aware evaluation reached **79.7% accuracy** on a held-out set of synthetic examples. The [project README](https://github.com/HamzaHasanAI/lahja-python#problems-we-found-and-how-we-addressed-them) documents the data, mistakes we found, how we fixed them, and the model's limits.
+
 ## Currently Exploring
 
 - AI application development
