@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img" aria-label="Footer">
+<style>
+:root{--e:#161b22;--l1:#0e4429;--l2:#006d32;--l3:#26a641;--l4:#39d353;--fg:#e6edf3;--mut:#8b949e;--bd:#30363d;--card:#0d1117;--warn:#d29922}
+@media (prefers-color-scheme: light){:root{--e:#ebedf0;--l1:#9be9a8;--l2:#40c463;--l3:#30a14e;--l4:#216e39;--fg:#1f2328;--mut:#59636e;--bd:#d1d9e0;--card:#ffffff;--warn:#bf8700}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+
+.w{fill:var(--l3);stroke:var(--l3);stroke-width:2;stroke-linejoin:round;animation:wv 3.6s ease-in-out infinite}
+@keyframes wv{0%,100%{opacity:.25}50%{opacity:1}}
+</style><title>Learning. Building. Exploring.</title>
+<defs><pattern id="p" x="30" y="14" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="11" height="11" rx="2" fill="var(--e)"/></pattern></defs>
+<rect x="30" y="14" width="840" height="98" fill="url(#p)"/>
+<path class="w" style="animation-delay:0.00s" d="M31 71h9v9h-9zM31 85h9v9h-9zM31 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.09s" d="M45 57h9v9h-9zM45 71h9v9h-9zM45 85h9v9h-9zM45 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.18s" d="M59 57h9v9h-9zM59 71h9v9h-9zM59 85h9v9h-9zM59 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.27s" d="M73 43h9v9h-9zM73 57h9v9h-9zM73 71h9v9h-9zM73 85h9v9h-9zM73 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.36s" d="M87 43h9v9h-9zM87 57h9v9h-9zM87 71h9v9h-9zM87 85h9v9h-9zM87 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.45s" d="M101 43h9v9h-9zM101 57h9v9h-9zM101 71h9v9h-9zM101 85h9v9h-9zM101 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.54s" d="M115 29h9v9h-9zM115 43h9v9h-9zM115 57h9v9h-9zM115 71h9v9h-9zM115 85h9v9h-9zM115 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.63s" d="M129 29h9v9h-9zM129 43h9v9h-9zM129 57h9v9h-9zM129 71h9v9h-9zM129 85h9v9h-9zM129 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.72s" d="M143 29h9v9h-9zM143 43h9v9h-9zM143 57h9v9h-9zM143 71h9v9h-9zM143 85h9v9h-9zM143 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.81s" d="M157 43h9v9h-9zM157 57h9v9h-9zM157 71h9v9h-9zM157 85h9v9h-9zM157 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.90s" d="M171 43h9v9h-9zM171 57h9v9h-9zM171 71h9v9h-9zM171 85h9v9h-9zM171 99h9v9h-9z"/>
+<path class="w" style="animation-delay:0.99s" d="M185 43h9v9h-9zM185 57h9v9h-9zM185 71h9v9h-9zM185 85h9v9h-9zM185 99h9v9h-9z"/>
+<path class="w" style="animation-delay:1.08s" d="M199 57h9v9h-9zM199 71h9v9h-9zM199 85h9v9h-9zM199 99h9v9h-9z"/>
+<path class="w" style="animation-delay:1.17s" d="M213 57h9v9h-9zM213 71h9v9h-9zM213 85h9v9h-9zM213 99h9v9h-9z"/>
+<path class="w" style="animation-delay:1.26s" d="M227 71h9v9h-9zM227 85h9v9h-9zM227 99h9v9h-9z"/>
+<path class="w" style="animation-delay:1.35s" d="M241 71h9v9h-9zM241 85h9v9h-9zM241 99h9v9h-9z"/>
+<path class="w" style="animation-delay:1.44s" d="M255 85h9v9h-9zM255 99h9v9h-9z"/>
+<path class="w" style="animation-delay:1.53s" d="M269 99h9v9h-9z"/>
+<path class="w" style="animation-delay:1.62s" d="M283 99h9v9h-9z"/>
+<path class="w" style="animation-delay:1.71s" d="M297 99h9v9h-9z"/>
+<path class="w" style="animation-delay:1.80s" d=""/>
+<path class="w" style="animation-delay:1.89s" d=""/>
+<path class="w" style="animation-delay:1.98s" d=""/>
+<path class="w" style="animation-delay:2.07s" d="M353 99h9v9h-9z"/>
+<path class="w" style="animation-delay:2.16s" d="M367 99h9v9h-9z"/>
+<path class="w" style="animation-delay:2.25s" d="M381 99h9v9h-9z"/>
+<path class="w" style="animation-delay:2.34s" d="M395 85h9v9h-9zM395 99h9v9h-9z"/>
+<path class="w" style="animation-delay:2.43s" d="M409 85h9v9h-9zM409 99h9v9h-9z"/>
+<path class="w" style="animation-delay:2.52s" d="M423 71h9v9h-9zM423 85h9v9h-9zM423 99h9v9h-9z"/>
+<path class="w" style="animation-delay:2.61s" d="M437 71h9v9h-9zM437 85h9v9h-9zM437 99h9v9h-9z"/>
+<path class="w" style="animation-delay:2.70s" d="M451 57h9v9h-9zM451 71h9v9h-9zM451 85h9v9h-9zM451 99h9v9h-9z"/>
+<path class="w" style="animation-delay:2.79s" d="M465 57h9v9h-9zM465 71h9v9h-9zM465 85h9v9h-9zM465 99h9v9h-9z"/>
+<path class="w" style="animation-delay:2.88s" d="M479 43h9v9h-9zM479 57h9v9h-9zM479 71h9v9h-9zM479 85h9v9h-9zM479 99h9v9h-9z"/>
+<path class="w" style="animation-delay:2.97s" d="M493 43h9v9h-9zM493 57h9v9h-9zM493 71h9v9h-9zM493 85h9v9h-9zM493 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.06s" d="M507 43h9v9h-9zM507 57h9v9h-9zM507 71h9v9h-9zM507 85h9v9h-9zM507 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.15s" d="M521 29h9v9h-9zM521 43h9v9h-9zM521 57h9v9h-9zM521 71h9v9h-9zM521 85h9v9h-9zM521 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.24s" d="M535 29h9v9h-9zM535 43h9v9h-9zM535 57h9v9h-9zM535 71h9v9h-9zM535 85h9v9h-9zM535 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.33s" d="M549 43h9v9h-9zM549 57h9v9h-9zM549 71h9v9h-9zM549 85h9v9h-9zM549 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.42s" d="M563 43h9v9h-9zM563 57h9v9h-9zM563 71h9v9h-9zM563 85h9v9h-9zM563 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.51s" d="M577 43h9v9h-9zM577 57h9v9h-9zM577 71h9v9h-9zM577 85h9v9h-9zM577 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.60s" d="M591 57h9v9h-9zM591 71h9v9h-9zM591 85h9v9h-9zM591 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.69s" d="M605 57h9v9h-9zM605 71h9v9h-9zM605 85h9v9h-9zM605 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.78s" d="M619 71h9v9h-9zM619 85h9v9h-9zM619 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.87s" d="M633 71h9v9h-9zM633 85h9v9h-9zM633 99h9v9h-9z"/>
+<path class="w" style="animation-delay:3.96s" d="M647 85h9v9h-9zM647 99h9v9h-9z"/>
+<path class="w" style="animation-delay:4.05s" d="M661 85h9v9h-9zM661 99h9v9h-9z"/>
+<path class="w" style="animation-delay:4.14s" d="M675 99h9v9h-9z"/>
+<path class="w" style="animation-delay:4.23s" d="M689 99h9v9h-9z"/>
+<path class="w" style="animation-delay:4.32s" d="M703 99h9v9h-9z"/>
+<path class="w" style="animation-delay:4.41s" d=""/>
+<path class="w" style="animation-delay:4.50s" d=""/>
+<path class="w" style="animation-delay:4.59s" d="M745 99h9v9h-9z"/>
+<path class="w" style="animation-delay:4.68s" d="M759 99h9v9h-9z"/>
+<path class="w" style="animation-delay:4.77s" d="M773 99h9v9h-9z"/>
+<path class="w" style="animation-delay:4.86s" d="M787 85h9v9h-9zM787 99h9v9h-9z"/>
+<path class="w" style="animation-delay:4.95s" d="M801 85h9v9h-9zM801 99h9v9h-9z"/>
+<path class="w" style="animation-delay:5.04s" d="M815 71h9v9h-9zM815 85h9v9h-9zM815 99h9v9h-9z"/>
+<path class="w" style="animation-delay:5.13s" d="M829 71h9v9h-9zM829 85h9v9h-9zM829 99h9v9h-9z"/>
+<path class="w" style="animation-delay:5.22s" d="M843 57h9v9h-9zM843 71h9v9h-9zM843 85h9v9h-9zM843 99h9v9h-9z"/>
+<path class="w" style="animation-delay:5.31s" d="M857 57h9v9h-9zM857 71h9v9h-9zM857 85h9v9h-9zM857 99h9v9h-9z"/>
+<text x="450" y="148" text-anchor="middle" font-size="16" font-weight="600" fill="var(--fg)">Learning. Building. Exploring Artificial Intelligence.</text>
+</svg>

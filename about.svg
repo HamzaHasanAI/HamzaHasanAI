@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="About Hamza">
+<style>
+:root{--e:#161b22;--l1:#0e4429;--l2:#006d32;--l3:#26a641;--l4:#39d353;--fg:#e6edf3;--mut:#8b949e;--bd:#30363d;--card:#0d1117;--warn:#d29922}
+@media (prefers-color-scheme: light){:root{--e:#ebedf0;--l1:#9be9a8;--l2:#40c463;--l3:#30a14e;--l4:#216e39;--fg:#1f2328;--mut:#59636e;--bd:#d1d9e0;--card:#ffffff;--warn:#bf8700}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.cur{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+</style><title>About</title>
+<rect x="10" y="10" width="880" height="250" rx="12" fill="var(--card)" stroke="var(--bd)"/>
+<line x1="10" y1="48" x2="890" y2="48" stroke="var(--bd)"/>
+<circle cx="34" cy="29" r="6" fill="#ff5f56"/>
+<circle cx="54" cy="29" r="6" fill="#ffbd2e"/>
+<circle cx="74" cy="29" r="6" fill="#27c93f"/>
+<text x="450" y="34" text-anchor="middle" font-size="12" fill="var(--mut)">hamza@profile: ~</text>
+<clipPath id="c0"><rect x="30" y="64" width="0" height="26"><animate attributeName="width" values="3;11;20;28;37;45;54;62;71;79;88;96;104;113;121;130;138;147;155;164;172;180;189;197;206;214;223;231;240;248;256;265;273;282;290;299;307;316;324;333;341;349;358;366;375;383;392;400;409;417;425;900" calcMode="discrete" dur="1.25s" begin="0.60s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#c0)"><text x="30" y="82" font-size="14" xml:space="preserve"><tspan fill="var(--l4)">$ </tspan><tspan fill="var(--l3)">whoami&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="var(--fg)">Hamza Hasan, Computer Science student</tspan></text></g>
+<clipPath id="c1"><rect x="30" y="96" width="0" height="26"><animate attributeName="width" values="3;11;20;28;37;45;54;62;71;79;88;96;104;113;121;130;138;147;155;164;172;180;189;197;206;214;223;231;240;248;256;265;273;282;290;299;307;316;324;333;341;349;358;366;375;383;392;400;900" calcMode="discrete" dur="1.18s" begin="2.05s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#c1)"><text x="30" y="114" font-size="14" xml:space="preserve"><tspan fill="var(--l4)">$ </tspan><tspan fill="var(--l3)">university&#160;</tspan><tspan fill="var(--fg)">German Jordanian University, Amman</tspan></text></g>
+<clipPath id="c2"><rect x="30" y="128" width="0" height="26"><animate attributeName="width" values="3;11;20;28;37;45;54;62;71;79;88;96;104;113;121;130;138;147;155;164;172;180;189;197;206;214;223;231;240;248;256;265;273;282;290;299;307;316;324;333;341;349;358;366;900" calcMode="discrete" dur="1.07s" begin="3.42s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#c2)"><text x="30" y="146" font-size="14" xml:space="preserve"><tspan fill="var(--l4)">$ </tspan><tspan fill="var(--l3)">focus&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="var(--fg)">AI agents, generative AI, LLMs</tspan></text></g>
+<clipPath id="c3"><rect x="30" y="160" width="0" height="26"><animate attributeName="width" values="3;11;20;28;37;45;54;62;71;79;88;96;104;113;121;130;138;147;155;164;172;180;189;197;206;214;223;231;240;248;256;265;273;282;290;299;307;316;324;333;341;349;900" calcMode="discrete" dur="1.03s" begin="4.70s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#c3)"><text x="30" y="178" font-size="14" xml:space="preserve"><tspan fill="var(--l4)">$ </tspan><tspan fill="var(--l3)">building&#160;&#160;&#160;</tspan><tspan fill="var(--fg)">multi-agent systems with n8n</tspan></text></g>
+<clipPath id="c4"><rect x="30" y="192" width="0" height="26"><animate attributeName="width" values="3;11;20;28;37;45;54;62;71;79;88;96;104;113;121;130;138;147;155;164;172;180;189;197;206;214;223;231;240;248;256;265;273;282;290;299;307;316;324;333;341;349;358;366;375;383;392;400;409;900" calcMode="discrete" dur="1.20s" begin="5.92s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#c4)"><text x="30" y="210" font-size="14" xml:space="preserve"><tspan fill="var(--l4)">$ </tspan><tspan fill="var(--l3)">learning&#160;&#160;&#160;</tspan><tspan fill="var(--fg)">Python (OOP), SQL, machine learning</tspan></text></g>
+<clipPath id="c5"><rect x="30" y="224" width="0" height="26"><animate attributeName="width" values="3;11;20;28;37;45;54;62;71;79;88;96;104;113;121;130;138;147;155;164;172;180;189;197;206;900" calcMode="discrete" dur="0.60s" begin="7.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#c5)"><text x="30" y="242" font-size="14" xml:space="preserve"><tspan fill="var(--l4)">$ </tspan><tspan fill="var(--l3)">goal&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="var(--fg)">AI Engineer</tspan></text></g>
+<rect class="cur" x="30" y="260" width="9" height="17" fill="var(--l4)" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.01s" begin="8.12s" fill="freeze"/></rect>
+</svg>

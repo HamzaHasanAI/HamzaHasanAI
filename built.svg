@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="What I have built">
+<style>
+:root{--e:#161b22;--l1:#0e4429;--l2:#006d32;--l3:#26a641;--l4:#39d353;--fg:#e6edf3;--mut:#8b949e;--bd:#30363d;--card:#0d1117;--warn:#d29922}
+@media (prefers-color-scheme: light){:root{--e:#ebedf0;--l1:#9be9a8;--l2:#40c463;--l3:#30a14e;--l4:#216e39;--fg:#1f2328;--mut:#59636e;--bd:#d1d9e0;--card:#ffffff;--warn:#bf8700}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+
+.t{opacity:0;animation:fade .7s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sq{opacity:0;animation:lit .4s ease-out forwards}
+@keyframes lit{from{opacity:0}to{opacity:1}}
+</style><title>What I have built</title>
+<text x="30" y="30" font-size="22" font-weight="700" fill="var(--fg)">What I Have Built</text>
+<g class="t" style="animation-delay:0.20s"><rect x="30" y="52" width="201" height="176" rx="10" fill="var(--card)" stroke="var(--bd)"/>
+<rect class="sq" style="animation-delay:0.60s;fill:var(--l1)" x="46" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:0.72s;fill:var(--l2)" x="61" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:0.84s;fill:var(--l3)" x="76" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:0.96s;fill:var(--l4)" x="91" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.08s;fill:var(--l3)" x="106" y="68" width="11" height="11" rx="2"/>
+<text x="46" y="110" font-size="15" font-weight="700" fill="var(--fg)">RAG AI Agent</text>
+<text x="46" y="138" font-size="12.5" fill="var(--mut)">Chatbot connected to a SaaS</text>
+<text x="46" y="158" font-size="12.5" fill="var(--mut)">product. A company uploads</text>
+<text x="46" y="178" font-size="12.5" fill="var(--mut)">documents and asks about</text>
+<text x="46" y="198" font-size="12.5" fill="var(--mut)">them whenever it wants.</text>
+</g>
+<g class="t" style="animation-delay:0.55s"><rect x="243" y="52" width="201" height="176" rx="10" fill="var(--card)" stroke="var(--bd)"/>
+<rect class="sq" style="animation-delay:0.95s;fill:var(--l2)" x="259" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.07s;fill:var(--l3)" x="274" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.19s;fill:var(--l4)" x="289" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.31s;fill:var(--l3)" x="304" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.43s;fill:var(--l1)" x="319" y="68" width="11" height="11" rx="2"/>
+<text x="259" y="110" font-size="15" font-weight="700" fill="var(--fg)">Master Agent Network</text>
+<text x="259" y="138" font-size="12.5" fill="var(--mut)">n8n multi-agent workflow:</text>
+<text x="259" y="158" font-size="12.5" fill="var(--mut)">intent routing, specialist</text>
+<text x="259" y="178" font-size="12.5" fill="var(--mut)">agents, and human</text>
+<text x="259" y="198" font-size="12.5" fill="var(--mut)">escalation via Slack.</text>
+</g>
+<g class="t" style="animation-delay:0.90s"><rect x="456" y="52" width="201" height="176" rx="10" fill="var(--card)" stroke="var(--bd)"/>
+<rect class="sq" style="animation-delay:1.30s;fill:var(--l3)" x="472" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.42s;fill:var(--l4)" x="487" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.54s;fill:var(--l3)" x="502" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.66s;fill:var(--l1)" x="517" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.78s;fill:var(--l2)" x="532" y="68" width="11" height="11" rx="2"/>
+<text x="472" y="110" font-size="15" font-weight="700" fill="var(--fg)">Websites, CRM &amp; ERP</text>
+<text x="472" y="138" font-size="12.5" fill="var(--mut)">Websites (including one for</text>
+<text x="472" y="158" font-size="12.5" fill="var(--mut)">a dairy factory) and CRM /</text>
+<text x="472" y="178" font-size="12.5" fill="var(--mut)">ERP programs, built with</text>
+<text x="472" y="198" font-size="12.5" fill="var(--mut)">AI-assisted development.</text>
+</g>
+<g class="t" style="animation-delay:1.25s"><rect x="669" y="52" width="201" height="176" rx="10" fill="var(--card)" stroke="var(--bd)"/>
+<rect class="sq" style="animation-delay:1.65s;fill:var(--l4)" x="685" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.77s;fill:var(--l3)" x="700" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:1.89s;fill:var(--l1)" x="715" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:2.01s;fill:var(--l2)" x="730" y="68" width="11" height="11" rx="2"/>
+<rect class="sq" style="animation-delay:2.13s;fill:var(--l3)" x="745" y="68" width="11" height="11" rx="2"/>
+<text x="685" y="110" font-size="15" font-weight="700" fill="var(--fg)">Assembly Project</text>
+<text x="685" y="138" font-size="12.5" fill="var(--mut)">University project: counting</text>
+<text x="685" y="158" font-size="12.5" fill="var(--mut)">leading zeros in assembly,</text>
+<text x="685" y="178" font-size="12.5" fill="var(--mut)">with testing and</text>
+<text x="685" y="198" font-size="12.5" fill="var(--mut)">performance concepts.</text>
+</g>
+</svg>

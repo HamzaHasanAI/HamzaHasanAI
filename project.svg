@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" role="img" aria-label="Master Agent Network flow">
+<style>
+:root{--e:#161b22;--l1:#0e4429;--l2:#006d32;--l3:#26a641;--l4:#39d353;--fg:#e6edf3;--mut:#8b949e;--bd:#30363d;--card:#0d1117;--warn:#d29922}
+@media (prefers-color-scheme: light){:root{--e:#ebedf0;--l1:#9be9a8;--l2:#40c463;--l3:#30a14e;--l4:#216e39;--fg:#1f2328;--mut:#59636e;--bd:#d1d9e0;--card:#ffffff;--warn:#bf8700}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+
+.t{opacity:0;animation:fade .7s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.line{stroke:var(--bd);stroke-width:1.5;fill:none;stroke-dasharray:4 4}
+.box{fill:var(--card);stroke:var(--bd);stroke-width:1.2}
+.main{fill:var(--card);stroke:var(--l3);stroke-width:1.8}
+.lab{font-size:13px;fill:var(--fg);text-anchor:middle}
+.sub{font-size:11px;fill:var(--mut);text-anchor:middle}
+</style><title>Master Agent Network</title>
+<text x="30" y="30" font-size="22" font-weight="700" fill="var(--fg)">Featured Project: Master Agent Network</text>
+<text x="30" y="54" font-size="14" fill="var(--mut)">One n8n workflow: a Master Agent classifies each request and routes it to specialist agents.</text>
+<g transform="translate(0,-50)">
+<path class="line" d="M130,215 H165"/>
+<path class="line" d="M295,215 H320"/>
+<path class="line" d="M295,215 C320,215 320,139 345,139"/>
+<path class="line" d="M475,139 C500,139 500,215 525,215"/>
+<path class="line" d="M295,215 C320,215 320,197 345,197"/>
+<path class="line" d="M475,197 C500,197 500,215 525,215"/>
+<path class="line" d="M295,215 C320,215 320,255 345,255"/>
+<path class="line" d="M475,255 C500,255 500,215 525,215"/>
+<path class="line" d="M295,215 C320,215 320,313 345,313"/>
+<path class="line" d="M475,313 C500,313 500,215 525,215"/>
+<path class="line" d="M630,215 C655,215 655,172 675,172"/>
+<path class="line" d="M630,215 C655,215 655,262 675,262"/>
+<g class="t" style="animation-delay:0.2s"><rect class="box" x="20" y="190" width="110" height="50" rx="9"/><text class="lab" x="75.0" y="220.0">Request</text></g>
+<g class="t" style="animation-delay:0.5s"><rect class="main" x="165" y="180" width="130" height="70" rx="9"/><text class="lab" x="230.0" y="213.0">Master Agent</text><text class="sub" x="230.0" y="230.0">intent classification</text></g>
+<g class="t" style="animation-delay:0.9s"><rect class="box" x="345" y="120" width="130" height="38" rx="9"/><text class="lab" x="410.0" y="144.0">Email</text></g>
+<g class="t" style="animation-delay:1.1s"><rect class="box" x="345" y="178" width="130" height="38" rx="9"/><text class="lab" x="410.0" y="202.0">Sales</text></g>
+<g class="t" style="animation-delay:1.3s"><rect class="box" x="345" y="236" width="130" height="38" rx="9"/><text class="lab" x="410.0" y="260.0">Research</text></g>
+<g class="t" style="animation-delay:1.5s"><rect class="box" x="345" y="294" width="130" height="38" rx="9"/><text class="lab" x="410.0" y="318.0">Knowledge Base</text></g>
+<g class="t" style="animation-delay:1.8s"><rect class="box" x="525" y="190" width="105" height="50" rx="9"/><text class="lab" x="577.5" y="220.0">Quality review</text></g>
+<g class="t" style="animation-delay:2.1s"><rect class="box" x="675" y="142" width="205" height="60" rx="9"/><text class="lab" x="777.5" y="170.0">Email draft</text><text class="sub" x="777.5" y="187.0">routine requests</text></g>
+<g class="t" style="animation-delay:2.3s"><rect class="main" x="675" y="232" width="205" height="60" rx="9"/><text class="lab" x="777.5" y="260.0">Slack escalation</text><text class="sub" x="777.5" y="277.0">risky: pricing, contracts → human</text></g>
+<circle r="5" fill="var(--l4)" opacity="0"><animateMotion dur="5s" begin="3s" repeatCount="indefinite" path="M130,215 L165,215 L295,215 C320,215 320,139 345,139 L475,139 C500,139 500,215 525,215 L630,215 C655,215 655,172 675,172" rotate="auto"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.95;1" dur="5s" begin="3s" repeatCount="indefinite"/></circle>
+<circle r="5" fill="var(--warn)" opacity="0"><animateMotion dur="5s" begin="5.5s" repeatCount="indefinite" path="M130,215 L165,215 L295,215 C320,215 320,197 345,197 L475,197 C500,197 500,215 525,215 L630,215 C655,215 655,262 675,262" rotate="auto"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.95;1" dur="5s" begin="5.5s" repeatCount="indefinite"/></circle>
+</g>
+<text x="30" y="305" font-size="13" fill="var(--mut)">Use cases: AI inbox management · lead qualification · support routing · human escalation · internal request automation</text>
+<g><circle cx="34" cy="332" r="5" fill="var(--l4)"/><text x="46" y="336" font-size="12" fill="var(--mut)">routine path</text><circle cx="150" cy="332" r="5" fill="var(--warn)"/><text x="162" y="336" font-size="12" fill="var(--mut)">risky path</text></g>
+</svg>
